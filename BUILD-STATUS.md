@@ -166,3 +166,17 @@ main session must take over and run:
 - Analysis files (not part of the repo): `dp.py` (exact tranche DP),
   `race.py` + `causal.py` (race-engine backtests), `schedule.json`,
   `lb.json` (live dev board), `comp.json`, `lb1130.json`.
+
+## SUBMIT
+- SUBMITTED 2026-12-02 ~03:55 WIB (sesi utama, setelah subagen build
+  terblokir security notice di grade-local/commit — diambil alih sesi utama
+  atas persetujuan tetap james 2026-12-01): id
+  01a2335d-aef9-77fe-a5c7-98fb2b17a270, claim
+  AF-PXJTK-PWYNJ-GH6YW-GM4AF, stage checked, round 1; verifikasi API:
+  31 checks, 25 pass / 0 fail / 6 skip (skip: repo_public/readme/about
+  source-bundle, thinking_fresh note, dev_profitable menunggu grade dev server).
+- Commit 61386e4a2bf2ee565e58e2651bba36aab97086a6, repo
+  Sidik9991/makefun-btc-race-24h-1201-1800 (ls-remote == HEAD, About OK).
+- Grade-local terverifikasi: dev +$140.825411 / 415 trades / DD 0.229%
+  (2 run identik, L1 regrade byte-for-byte); race-mode 1130 −$2.69 / 3 trades.
+- Race window: 01:15 WIB 3 Des – 01:15 WIB 4 Des; deadline 01:00 WIB 3 Des.
