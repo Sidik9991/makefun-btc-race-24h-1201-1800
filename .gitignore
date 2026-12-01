@@ -1,2 +1,5 @@
 .tmp/
 node_modules/
+makefun-keypair.json
+muse-usage.jsonl
+transcripts.tar.gz
